@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**bpengineer/bpengineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="1312" height="736" alt="banner png" src="https://github.com/user-attachments/assets/3a128416-5a7c-4502-9346-1a4facd00daf" />
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Biomedical Engineer | M.Sc. Student in Electrical & Electronics Engineering
+
+**Research · Engineering**
+
+<br>
+
+*Where Science Meets Engineering.*
+
+</div>
